@@ -7,3 +7,5 @@ hello
 branch merging
 this is new [button].
 it is amazing .
+<br>
+fetch function
